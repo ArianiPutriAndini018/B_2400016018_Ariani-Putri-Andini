@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+body {
+  background: #FFFDE7;
+  color: #2E2618;
+  font-family: 'Poppins', sans-serif;
+}
+
+.glass {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 253, 231, 0.75),
+    rgba(246, 227, 186, 0.55)
+  );
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(207,178,132,0.35);
+}
+
+.glow {
+  box-shadow:
+    0 30px 80px rgba(207,178,132,0.35),
+    inset 0 0 0 1px rgba(255,255,255,0.4);
+}
+
+.section-padding {
+  padding: 7rem 1.5rem;
+}
