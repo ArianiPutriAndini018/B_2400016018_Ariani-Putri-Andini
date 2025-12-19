@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 
 import p1 from "../assets/projects/proyek kmo.png";
 import p2 from "../assets/projects/proyek tekweb.png";
-import p3 from "../assets/projects/proyek SIM.png";
+import p3 from "../assets/projects/proyek-sim.png";
 import p4 from "../assets/projects/proyek minihack.png"
 import p5 from "../assets/projects/proyek apollo.png"
 import p6 from "../assets/projects/proyek ruang ekspresi.png"
